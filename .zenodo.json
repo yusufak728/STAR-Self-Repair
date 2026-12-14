@@ -1,0 +1,13 @@
+{
+  "title": "STAR: Astrocyte-Inspired State-Augmented Repair for Supervised Memristive AI Hardware Systems (code)",
+  "upload_type": "software",
+  "description": "Code for the paper \"STAR: Astrocyte-Inspired STate-Augmented Repair for Supervised Memristive AI Hardware Systems\" (Neuromorphic Computing and Engineering). Equilibrium Propagation training of differential-pair memristive networks, stuck-at fault injection, and STAR repair.",
+  "creators": [
+    {"name": "Khan, Yusuf Ahmed", "affiliation": "The Pennsylvania State University"},
+    {"name": "Han, Zhuangyu", "affiliation": "The Pennsylvania State University"},
+    {"name": "Sengupta, Abhronil", "affiliation": "The Pennsylvania State University"}
+  ],
+  "license": "MIT",
+  "keywords": ["equilibrium propagation", "fault tolerance", "memristive crossbar", "astrocyte", "self-repair", "stuck-at faults"],
+  "access_right": "open"
+}

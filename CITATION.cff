@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "STAR: Astrocyte-Inspired State-Augmented Repair (code)"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/NeuroCompLab-psu/STAR-Self-Repair"
+authors:
+  - family-names: Khan
+    given-names: Yusuf Ahmed
+    affiliation: The Pennsylvania State University
+  - family-names: Han
+    given-names: Zhuangyu
+    affiliation: The Pennsylvania State University
+  - family-names: Sengupta
+    given-names: Abhronil
+    affiliation: The Pennsylvania State University
+preferred-citation:
+  type: article
+  title: "STAR: Astrocyte-Inspired STate-Augmented Repair for Supervised Memristive AI Hardware Systems"
+  authors:
+    - family-names: Khan
+      given-names: Yusuf Ahmed
+    - family-names: Han
+      given-names: Zhuangyu
+    - family-names: Sengupta
+      given-names: Abhronil
+  journal: "Neuromorphic Computing and Engineering"
+  year: 2026

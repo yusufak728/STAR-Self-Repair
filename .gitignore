@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+results/
+mnist_pytorch/
+cifar10_pytorch/
+cifar100_pytorch/
+*.log
+*.pt
+*.tar
+.ipynb_checkpoints/
+.DS_Store
